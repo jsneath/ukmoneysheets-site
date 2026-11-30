@@ -233,7 +233,7 @@ export const guides: GuideMeta[] = [
   {
     slug: "uk-monthly-budget-google-sheets",
     faqSchema: true,
-    articleSchema: { datePublished: "2026-11-30", dateModified: "2026-11-30" },
+    articleSchema: { datePublished: "2026-09-17", dateModified: "2026-11-30" },
     ctaUrl: "https://www.etsy.com/listing/4460132151?utm_source=site",
     ctaLabel: "Get the UK Monthly Budget sheet on Etsy",
     seoTitle: "Google Sheets Budget Template UK 2026/27",

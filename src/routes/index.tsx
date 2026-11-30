@@ -311,6 +311,17 @@ function Home() {
               <ArrowRight className="size-4" />
             </Link>
           </div>
+          <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">
+            Start the year with a{" "}
+            <Link
+              to="/guides/$slug"
+              params={{ slug: "uk-monthly-budget-google-sheets" }}
+              className="font-semibold text-teal"
+            >
+              Google Sheets budget template
+            </Link>{" "}
+            for take-home pay, Council Tax and bills.
+          </p>
           <div className="mt-8 grid gap-5 md:grid-cols-3">
             {featured.map((guide) => (
               <GuideCard key={guide.slug} guide={guide} />

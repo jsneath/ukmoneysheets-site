@@ -61,6 +61,8 @@ export type GuideMeta = {
   product?: { name: string; image: string; imageAlt: string };
   /** Wide lifestyle header image for the visual guide layout (16:9). */
   headerImage?: { src: string; alt: string };
+  /** Emit Article JSON-LD (ISO dates, YYYY-MM-DD). */
+  articleSchema?: { datePublished: string; dateModified: string };
 };
 
 /** Homepage featured priority (Cash ISA → Help to Save → Register SA → budget / LISA / mortgage). */
@@ -230,14 +232,16 @@ export const guides: GuideMeta[] = [
   },
   {
     slug: "uk-monthly-budget-google-sheets",
+    faqSchema: true,
+    articleSchema: { datePublished: "2026-09-17", dateModified: "2026-11-30" },
     ctaUrl: "https://www.etsy.com/listing/4460132151?utm_source=site",
     ctaLabel: "Get the UK Monthly Budget sheet on Etsy",
-    seoTitle: "UK Monthly Budget Google Sheet: 2026 Guide",
-    title: "How to Use a UK Monthly Budget Spreadsheet in Google Sheets",
+    seoTitle: "Google Sheets Budget Template UK 2026/27",
+    title: "Google Sheets Budget Template UK: Set Up a Monthly Budget for 2027",
     description:
-      "Copy a UK-ready Google Sheet, set categories for real UK bills (rent or mortgage, council tax, utilities, groceries), enter take-home pay and planned amounts, then log actual spend weekly and adjust.",
+      "A good Google Sheets budget template for the UK starts with take-home pay, categories that match British bills (rent or mortgage, Council Tax, energy, groceries), planned versus actual amounts, and sinking funds for annual bills. Copy the sheet into your own Google Drive, then check it for 15 minutes each week.",
     metaDescription:
-      "Set up a UK monthly budget in Google Sheets for 2026: take-home pay, council tax, energy and sinking funds, plus a weekly planned vs actual check-in.",
+      "Google Sheets Budget Template UK for 2027: take-home pay, Council Tax, energy and sinking funds, plus a weekly planned vs actual check-in.",
     category: "Budgeting",
     featured: true,
     image: "/guides/uk-monthly-budget-google-sheets.jpg",
@@ -256,7 +260,7 @@ export const guides: GuideMeta[] = [
       },
     },
     shopLine:
-      "Get the UK Winter Energy Bill Tracker 2026/27 for Google Sheets on UKMoneySheets Etsy.",
+      "Get the UK Monthly Budget sheet for Google Sheets on UKMoneySheets Etsy.",
     related: [
       "autumn-budget-2026-what-it-means",
       "uk-christmas-savings-tracker",
@@ -707,8 +711,8 @@ const VISUAL: Record<
   },
   "uk-monthly-budget-google-sheets": {
     keyFacts: [
-      "Make your own copy: File → Make a copy into your Google Drive.",
-      "Use UK categories: rent or mortgage, council tax, energy, groceries.",
+      "Copy the template: File → Make a copy into your own Google Drive.",
+      "Use UK categories: rent or mortgage, Council Tax, energy, groceries.",
       "Start with take-home pay, then compare planned vs actual.",
       "A weekly 15-minute check-in is what makes the sheet useful.",
     ],

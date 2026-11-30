@@ -389,7 +389,7 @@ If you want a ready-made layout, [UKMoneySheets](https://www.etsy.com/listing/45
 
 It is Google Sheets (not Excel). You typically get a PDF with the Sheets link, then **File → Make a copy** into your own Drive.
 
-Pair it with a year-round **UK Monthly Budget Spreadsheet** if you want the Christmas sinking fund to sit inside your normal monthly plan.
+Pair it with a year-round [Google Sheets budget template](/guides/uk-monthly-budget-google-sheets) if you want the Christmas sinking fund to sit inside your normal monthly plan.
 
 A template holds the numbers. The weekly transfer is what cushions January.
 

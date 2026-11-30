@@ -2,59 +2,59 @@ export const monthlyBudget = `> This article is general money-management informa
 
 ## Who this is for
 
-This is for UK households — solo or sharing with a partner — who want a simple monthly plan in **Google Sheets**, not Excel, and not a US template full of 401(k) and “utilities (avg)” that do not match British bills.
+This is for UK households — solo or sharing with a partner — who want a simple monthly budget template in **Google Sheets**, not Excel, and not a US template full of 401(k) and “utilities (avg)” lines that do not match British bills.
 
-You want GBP, categories that sound like your life (council tax, TV licence, energy), and a living file you can open on a laptop or phone.
+You want GBP, categories that sound like your life (Council Tax, TV licence, energy), and a file you can open on a laptop or phone.
 
-If you also need to track self-employment income for HMRC, that is a separate job from a household budget. A Self Assessment / SA103 tracker is for tax records; this article is for planning household cash flow.
+Tracking self-employment income for HMRC is a separate job: a Self Assessment / SA103 tracker is for tax records, while this guide is for household cash flow.
 
 ## Budget sheet vs banking app
 
-Banking apps such as Monzo or Starling are excellent at showing **what already left the account**. A budget spreadsheet is the **plan**: what you meant to spend, what you actually spent, and what is left before payday.
+Banking apps such as Monzo or Starling show **what already left the account**. A budget spreadsheet is the **plan**: what you meant to spend, what you spent, and what is left before payday.
 
 Use both:
 
 - The app (or statements) for truth about transactions
 - The sheet for categories, planned amounts, sinking funds, and the weekly check-in
 
-A template will not fix overspending on its own. The weekly habit of comparing planned vs actual is what makes the sheet useful.
+For free guidance and a separate online planner, see [MoneyHelper’s budget planner](https://www.moneyhelper.org.uk/en/everyday-money/budgeting/budget-planner). A Google Sheet sits beside that kind of tool when you want a file you own and can customise.
 
-For free government-backed guidance and a separate online planner, see [MoneyHelper’s budget planner](https://www.moneyhelper.org.uk/en/everyday-money/budgeting/budget-planner). A Google Sheet sits beside that kind of tool when you want a file you own and can customise.
-
-## Make your own copy
+## Make your own copy of the template
 
 Work in **your** Google Drive so edits stay yours.
 
-Typical flow if you buy or download a template:
+Typical flow if you buy or download a Google Sheets template:
 
 1. Open the PDF you receive from the shop (it contains the Google Sheets link)
 2. Open the sheet in Google Sheets
 3. Use **File → Make a copy**
-4. Rename it (for example Household budget 2026) and save it in a Drive folder you will actually open
+4. Rename it (for example Household budget 2027) and save it in a Drive folder you will actually open
 
-If you build your own from scratch, create a blank Sheet and add the columns or tabs below — same idea, more setup time.
+Building from scratch? Create a blank Sheet and add the categories below — same idea, more setup time.
 
 Do not edit the original shared file if the link is view-only; always copy first.
 
 ## UK categories that matter
 
-Start with categories that match how UK households actually pay bills. Rename anything that does not fit; delete what you never use.
+Start with categories that match how UK households pay bills. Rename or delete anything that does not fit.
 
 **Housing and council**
 
 - Rent or mortgage
-- Council tax (often billed over **10 months**, April to January — plan for the months it is due)
+- Council Tax — [the cost is usually split into 10 monthly payments](https://www.gov.uk/council-tax/paying-your-bill). Your bill tells you the dates you have to pay. If you are having trouble paying, contact your council straight away — it can help, for example by spreading payments over 12 months instead of 10.
 - Home insurance (if paid monthly or as a sinking fund)
+
+In Northern Ireland, homes pay [domestic rates](https://www.nidirect.gov.uk/articles/properties-you-pay-rates) instead of Council Tax, so use a “Rates” line.
 
 If your budget has room left over after the mortgage payment, our [mortgage overpayment calculator](/guides/mortgage-overpayment-calculator) shows what a small monthly overpayment could save in interest.
 
 **Utilities and home**
 
 - Gas and electricity (or a dual-fuel bill)
-- Water
+- Water (if billed separately)
 - Broadband
 - Mobile phones
-- TV licence
+- [TV licence](https://www.gov.uk/find-licences/tv-licence) (needed if you watch or record live TV or use BBC iPlayer)
 
 For the gas and electricity line this winter, our [winter energy bills tracker](/guides/winter-energy-bills-tracker) guide shows how to log meter readings against the price cap rates.
 
@@ -75,7 +75,7 @@ For the gas and electricity line this winter, our [winter energy bills tracker](
 - Sinking funds (see below)
 - Longer-term savings
 
-Keep the list short enough that you will update it. Ten clear categories beat thirty abandoned ones.
+Ten clear categories beat thirty abandoned ones.
 
 ## Start with take-home pay
 
@@ -88,11 +88,13 @@ List income lines clearly, for example:
 - Regular side income you can rely on
 - Benefits or other regular credits you treat as income
 
+In Scotland, [Scottish Income Tax](https://www.gov.uk/scottish-income-tax) applies to wages, so take-home pay can differ from the rest of the UK on the same salary. Our [free take-home pay checker](/free-take-home-pay-checker) lets you pick Scottish or UK rates.
+
 If a pay rise or bonus takes either of you close to £100,000, [work out your adjusted net income (£100k childcare cliff)](/guides/adjusted-net-income-100k-childcare-hicbc) before you plan childcare costs — it decides Tax-Free Childcare and the 30 free hours in England.
 
-If your pay varies (shifts, freelance, commission), use a **cautious** month as the plan — a typical quieter month — and treat stronger months as bonus top-ups to savings or debt, not as a new permanent lifestyle floor.
+If your pay varies (shifts, freelance, commission), a common approach is to plan from a **cautious**, quieter month and treat stronger months as top-ups to savings or debt.
 
-Add the income total at the top of the month so every planned pound has a job, or sits in “unallocated” until you choose one.
+Put the income total at the top so every planned pound has a job, or sits in “unallocated”.
 
 ## Planned vs actual
 
@@ -100,20 +102,20 @@ Fill **planned** amounts first — before the month runs away.
 
 Then log **actual** spend. Two workable methods:
 
-1. **Transaction log** — paste or type lines from the bank app into an Expenses tab, tagged by category
+1. **Transaction log** — paste or type lines from the bank app into an expenses tab, tagged by category
 2. **Weekly category totals** — once a week, read the app’s category or merchant totals and enter one number per budget category
 
-Review the gap without a shame spiral. A red number is information: either the plan was unrealistic, a bill landed early, or spending needs a tweak next week. Move money between categories on purpose rather than pretending the plan was perfect.
+Review the gap without a shame spiral. A red number is information: the plan was unrealistic, a bill landed early, or spending needs a tweak. Move money between categories on purpose.
 
-A simple view that helps:
+A simple view that helps (illustrative figures, not official data):
 
 | Category | Planned (£) | Actual (£) | Left (£) |
 | --- | --- | --- | --- |
 | Groceries | 350 | 210 | 140 |
-| Council tax | 160 | 160 | 0 |
+| Council Tax | 160 | 160 | 0 |
 | Eating out | 80 | 95 | −15 |
 
-When “eating out” goes over, pull from a flexible category or cut next week’s plan — do not ignore it until payday.
+“Left” is planned minus actual. Eating out is £15 over; moving £15 from groceries leaves £125 there and the month still balances.
 
 ## Annual and irregular costs
 
@@ -128,15 +130,15 @@ Common UK examples:
 - Boiler cover or appliance replacement fund
 - Holiday deposit
 
-Work out the yearly cost, divide by 12 (or by the months until the bill), and treat that monthly amount as a planned line. When the bill arrives, the money is already waiting in savings or a labelled pot.
+Divide the yearly cost by 12 (or by the months left until the bill) and treat that as a planned line. When the bill arrives, the money is waiting in a labelled pot.
 
-If some of your Christmas pot will go in the Black Friday sales, our [Black Friday spending cap and price log](/guides/black-friday-spending-cap-price-log) guide shows how to cap that spending and check sale prices.
+If some of your Christmas pot went in the Black Friday sales, our [Black Friday spending cap and price log](/guides/black-friday-spending-cap-price-log) guide shows how to cap that spending and check sale prices.
 
 ## Shared budgets (partners)
 
 Google Sheets works well for couples because you can share **one live file** with edit access.
 
-Agree a few ground rules so it stays calm:
+A few ground rules keep it calm:
 
 - One person can own weekly data entry; the other still has full visibility
 - Shared categories for joint bills; optional personal “fun money” lines so nobody feels policed
@@ -154,50 +156,60 @@ In fifteen minutes:
 2. Move money between categories if something ran hot
 3. Check which bills are due before next payday
 4. Glance at sinking funds — still on track?
-5. Note one change for next month if the same category keeps blowing
+5. Note one change for next month if the same category keeps overspending
 
 Consistency beats a perfect spreadsheet you never open.
 
+## January 2027 money reset: set up your 2027 budget in 15 minutes
+
+January is a natural point for a fresh budget. A 15-minute sequence:
+
+1. **Make a 2027 copy.** Use **File → Make a copy** on last year’s sheet or the template, and name it Household budget 2027. Last year’s actuals stay intact.
+2. **Enter current take-home pay** from your latest payslip, not last year’s figure.
+3. **Set planned amounts.** Fixed bills first (rent or mortgage, Council Tax or rates, energy, broadband), then flexible categories.
+4. **List bills due in January** — direct debits, standing orders, December’s credit card balance, and any [Self Assessment tax due on 31 January](https://www.gov.uk/pay-self-assessment-tax-bill) if you file a return.
+5. **Check sinking funds** for known 2027 costs — insurance renewals, MOT, next Christmas — and set a monthly amount for each.
+
+[MoneyHelper’s budget planner](https://www.moneyhelper.org.uk/en/everyday-money/budgeting/budget-planner) is a free online tool you can use beside a sheet you own.
+
 ## How the UKMoneySheets monthly budget sheet fits
 
-If you would rather start from a UK-ready layout than build columns yourself, [UKMoneySheets](https://www.etsy.com/listing/4460132151?utm_source=site) sells a **UK Monthly Budget Spreadsheet for Google Sheets | Bills, Expenses & Savings**.
+If you would rather start from a UK-ready layout than build columns yourself, [UKMoneySheets](https://www.etsy.com/listing/4460132151?utm_source=site) sells a **UK Monthly Budget Spreadsheet**: a UK-ready Google Sheets layout for take-home pay, Council Tax, bills, expenses and savings.
 
-It is built for Google Sheets (not Excel). Delivery is typically a PDF that gives you the Sheets link so you can make a copy in your own Drive.
+It is built for Google Sheets (not Excel). Delivery is a PDF that gives you the Sheets link, so you can make a copy in your own Drive.
 
 Related products in the same shop if you want to go further later:
 
 - **UK Money Toolkit** bundle
 - **UK Net Worth Tracker**
-- **Savings Challenge Spreadsheet**
-- **Debt Payoff Spreadsheet**
+- **UK Savings Challenge Tracker**
+- **Debt Payoff Tracker**
 
-A bought template still needs your numbers and your weekly habit — it just removes the blank-page setup.
+A bought template still needs your numbers and your weekly habit; it just removes the blank-page setup.
 
 ## FAQ
 
-### What categories should a UK budget include?
+### What should a UK Google Sheets budget template include?
 
-Start with rent or mortgage, council tax, energy, water, broadband, mobile, TV licence, groceries, transport, insurance, debt minimums, subscriptions, and at least one sinking fund for annual bills. Add or remove lines until the list matches your real statements.
+Take-home pay at the top, then UK categories: rent or mortgage, Council Tax (or rates in Northern Ireland), energy, water, broadband, mobile, groceries, transport, insurance, debt minimums and subscriptions. Add planned and actual columns for each category, plus sinking funds for annual bills such as insurance renewals and Christmas.
 
-### Can I budget in Google Sheets on my phone?
+### Is there a monthly budget template for Google Sheets in the UK?
 
-Yes. Install Google Sheets, open your copy from Drive, and update actuals on the go. Many people still prefer a laptop for the first setup, then use the phone for quick weekly edits.
+Yes. You can build one in a blank Google Sheet using the categories above, or start from a UK-ready layout such as the UKMoneySheets UK Monthly Budget Spreadsheet. It is a Google Sheets file, not Excel: open the link, use File → Make a copy, and it saves to your own Google Drive.
 
-### Should I use cash envelopes or categories?
+### How do I set up a 2027 budget in Google Sheets in January?
 
-Either can work. Digital “envelopes” are just categories with planned limits. Category budgeting in a sheet is usually easier with bank cards and standing orders; physical cash envelopes still suit people who want hard limits on spending money. Pick the system you will stick to.
-
-### Is this financial advice?
-
-No. This article and any UKMoneySheets template are for organisation and education only. They are not advice on investments, debt solutions, or your personal finances. For free impartial guidance, try [MoneyHelper](https://www.moneyhelper.org.uk/en).
+Make a 2027 copy of your sheet, enter your current take-home pay, set planned amounts with fixed bills first, list the bills due in January, and check your sinking funds for known annual costs. Then update actual spending for 15 minutes each week.
 
 ## Get a UK monthly budget sheet (soft next step)
 
 You can build the structure above in a blank Google Sheet this weekend.
 
-If you want a ready-made UK layout for bills, expenses, and savings, grab the **UK Monthly Budget Spreadsheet for Google Sheets** from [UKMoneySheets on Etsy](https://www.etsy.com/listing/4460132151?utm_source=site), make your own copy, and keep the fifteen-minute weekly review.
+If you want a ready-made UK layout for bills, expenses and savings, get the **UK Monthly Budget Spreadsheet** from [UKMoneySheets on Etsy](https://www.etsy.com/listing/4460132151?utm_source=site), make your own copy, and keep the fifteen-minute weekly review.
 
-The sheet holds the plan. You make it true.`;
+The sheet holds the plan. You make it true.
+
+*General information only, not financial advice. Check [GOV.UK](https://www.gov.uk) for current rules.*`;
 
 export const sheetsVsExcel = `> This article is general product comparison for household budgeting, not financial advice.
 
@@ -259,7 +271,7 @@ Pick UKMoneySheets if:
 - You need UK categories and GBP out of the box
 - You are fine making a copy in your own Drive
 
-Start with the **UK Monthly Budget Spreadsheet for Google Sheets | Bills, Expenses & Savings**, or the wider **UK Money Toolkit** if you want several planners together.
+Start with a [Google Sheets budget template](/guides/uk-monthly-budget-google-sheets), or the wider **UK Money Toolkit** if you want several planners together.
 
 Browse: [UKMoneySheets on Etsy](https://www.etsy.com/shop/UkMoneySheets?utm_source=site)
 
@@ -564,7 +576,7 @@ This isn't a recommendation to fix or not to fix. The sheet shows what each opti
 **Put your tracker's monthly total into the gas and electricity line of your household budget, so January's higher bills are planned for rather than a surprise. Plan from your take-home pay, not your salary.**
 
 - Not sure what actually lands in your account? Use our [free take-home pay checker](/free-take-home-pay-checker).
-- Then see [how to use a UK monthly budget spreadsheet in Google Sheets](/guides/uk-monthly-budget-google-sheets) for planned vs actual and sinking funds — a monthly set-aside works well if the cap rises in January.
+- Then see our [Google Sheets budget template](/guides/uk-monthly-budget-google-sheets) for planned vs actual and sinking funds — a monthly set-aside is useful now the January cap is confirmed.
 - January also brings post-Christmas bills. If you're saving towards December, our [UK Christmas savings tracker guide](/guides/uk-christmas-savings-tracker) covers the saving side.
 - If you can't pay your bill, tell your energy supplier: Ofgem says they must help you if you ask, for example with a repayment plan or emergency credit ([Ofgem](https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-october-and-31-december-2026)).
 

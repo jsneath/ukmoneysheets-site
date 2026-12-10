@@ -342,6 +342,8 @@ Start with the official cryptoassets guidance:
 - [Work out if you need to pay CGT](https://www.gov.uk/capital-gains-tax/work-out-need-to-pay)
 - [Report and pay Capital Gains Tax](https://www.gov.uk/report-and-pay-your-capital-gains-tax)
 
+> **Reporting dates.** If your capital gain is not from a UK residential property, you can report your gain in a Self Assessment tax return or using the ‘real time’ Capital Gains Tax service. For the real time service, you must report by 31 December in the tax year after you made your gain and pay by 31 January. For example, if you made a gain in the 2025 to 2026 tax year, you need to report it by 31 December 2026 and pay by 31 January 2027. You must be a UK resident to use this service. If you’re already registered for Self Assessment, you’ll also need to include details of the sale in your Self Assessment tax return. Source: [GOV.UK, If you have other capital gains to report](https://www.gov.uk/report-and-pay-your-capital-gains-tax/if-you-have-other-capital-gains-to-report).
+
 GOV.UK’s cryptoassets guidance explains that for each pool of tokens you should keep separate records of transactions, including type of tokens, dates, quantities, sterling values, bank evidence, and pooled costs before and after disposals.
 
 You may need to report and pay CGT when your taxable gains for the tax year sit above the annual exempt amount — and there are also rules about reporting based on disposal proceeds even when gains look small. **Do not guess.** Use the live GOV.UK pages for the current allowance, rates, and reporting triggers. At the time of writing, GOV.UK’s allowances page shows an annual exempt amount of **£3,000** for individuals — re-check before you rely on that figure.
@@ -403,7 +405,7 @@ A personal tracker (or specialist UK crypto tax software) is where you reconcile
 
 ## How the UKMoneySheets crypto tracker fits
 
-[UKMoneySheets](https://www.etsy.com/listing/4459672655?utm_source=site) sells a **UK Crypto Portfolio Tracker 2025/26 | Section 104 Estimate | Google Sheets**.
+[UKMoneySheets](https://www.etsy.com/listing/4459672655?utm_source=site) has a **UK Crypto Portfolio Tracker 2025/26 | Section 104 Estimate | Google Sheets**.
 
 It is Google Sheets (not Excel), delivered typically via a PDF with a Sheets link so you can **File → Make a copy**.
 

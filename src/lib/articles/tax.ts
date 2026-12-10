@@ -853,10 +853,9 @@ Child Benefit in this example: (£27.05 + £17.90) × 53 = **£2,382.35** for 20
 - **The charge:** 1% of your Child Benefit for every £200 over £60,000; all of it once your ANI is £80,000 or more.
 - **Who pays:** if both partners are over £60,000, the one with the **higher** ANI pays.
 - **How to pay:** through PAYE or Self Assessment. If you already file a return for another reason, you must pay it through Self Assessment.
-
-> **Self Assessment and the 31 January 2027 deadline.** You must pay the tax charge through Self Assessment if you need to send a tax return for another reason. For the 2025 to 2026 tax year, you must submit your online tax return by 11:59pm on 31 January 2027 and pay your Self Assessment tax by 11:59pm on 31 January 2027. Otherwise you can choose to pay the tax charge through PAYE instead. Sources: [GOV.UK, Pay the tax charge through Self Assessment](https://www.gov.uk/child-benefit-tax-charge/pay-tax-charge-self-assessment) and [GOV.UK, Self Assessment deadlines](https://www.gov.uk/self-assessment-tax-returns/deadlines).
-
 - **Opting out:** you can stop the payments but stay registered for Child Benefit. That keeps your National Insurance credits, which count towards your State Pension.
+
+> **Self Assessment and the 31 January 2027 deadline.** If you need to send a tax return for another reason, you must pay the tax charge through Self Assessment, on your 2025 to 2026 return by 31 January 2027. You can only pay the tax charge through PAYE if all of the following apply: you do not need to send a tax return for another reason, you’re paying the tax charge for the current or previous tax year onwards, and it’s on or before 31 January after the tax year you need to pay for. For the 2025 to 2026 tax year, if it’s on or before 31 January 2027, you can pay through PAYE. Sources: [GOV.UK, Pay the tax charge through Self Assessment](https://www.gov.uk/child-benefit-tax-charge/pay-tax-charge-self-assessment), [GOV.UK, Pay the tax charge through PAYE](https://www.gov.uk/child-benefit-tax-charge/pay-tax-charge-paye) and [GOV.UK, Self Assessment deadlines](https://www.gov.uk/self-assessment-tax-returns/deadlines).
 
 ([GOV.UK: High Income Child Benefit Charge](https://www.gov.uk/child-benefit-tax-charge))
 
